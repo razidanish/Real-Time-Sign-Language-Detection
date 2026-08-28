@@ -18,7 +18,7 @@ This project demonstrates a real-time American Sign Language (ASL) gesture recog
 * NumPy & Pickle
 
 ## Project Structure
-* `templates/home.html` — Web UI layout for the interactive browser interface.
+* `templates` — Web UI layout for the interactive browser interface.
 * `app.py` — Runs the main Flask web server and live streaming video feed.
 * `inference_classifier.py` — Standalone script to execute direct webcam prediction locally.
 * `create_dataset.py` — Script to capture and extract hand landmark coordinate data.
