@@ -1,28 +1,22 @@
-# Sign Language Detection Project
+# Real-Time Sign Language Detection System
 
-## Overview
-This project detects American Sign Language (ASL) gestures using computer vision and machine learning. It includes:
+An advanced Computer Vision and Machine Learning application designed to recognize and interpret American Sign Language (ASL) gestures in real-time via a webcam feed.
 
-1. **Dataset Preparation**: Extracts hand landmarks from images of ASL gestures (A to Z).
-2. **Model Training**: Trains a Random Forest classifier on the preprocessed data.
-3. **Real-time Inference**: Detects and recognizes ASL gestures using a webcam.
+## Key Features
+* Real-time hand tracking and landmark extraction using MediaPipe.
+* Robust gesture classification using a trained Machine Learning model.
+* Clean and interactive Flask web interface for live inference.
+* Custom dataset collection script included for retraining.
 
-## Dataset
-The dataset comprises images representing ASL letters from A to Z.
+## Tech Stack
+* Python
+* OpenCV (Computer Vision)
+* MediaPipe (Hand Landmarking)
+* Scikit-Learn (Classifier Engine)
+* Flask (Web Framework)
 
-## Prerequisites
-- Python 3.7 or higher
-- OpenCV
-- MediaPipe
-- NumPy
-- Scikit-learn
-- Pickle
-
-## Scripts
-- `create_dataset.py`: Extracts hand landmarks from ASL images.
-- `train_classifier.py`: Trains a Random Forest classifier.
-- `inference_classifier.py`: Detects and recognizes ASL gestures using a webcam.
-
-## Acknowledgments
-- Dataset: [ASL Alphabet Dataset](https://www.kaggle.com/datasets/debashishsau/aslamerican-sign-language-aplhabet-dataset)
-- MediaPipe library for hand landmark detection.
+## Project Structure
+* `app.py`: Main Flask application hosting the web server and processing live frames.
+* `inference_classifier.py`: Independent script to run live camera detection locally.
+* `train_classifier.py` & `model_train.py`: Scripts handling data preprocessing and classifier training.
+* `create_dataset.py`: Streamlined pipeline to capture custom hand frames for expansion.
