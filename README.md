@@ -1,22 +1,25 @@
 # Real-Time Sign Language Detection System
 
-An advanced Computer Vision and Machine Learning application designed to recognize and interpret American Sign Language (ASL) gestures in real-time via a webcam feed.
+## Project Overview
+This project demonstrates a real-time American Sign Language (ASL) gesture recognition system. It uses computer vision to track hand movements via a webcam and applies a machine learning model to instantly predict alphabet signs (A to Z) from a live video feed.
 
-## Key Features
-* Real-time hand tracking and landmark extraction using MediaPipe.
-* Robust gesture classification using a trained Machine Learning model.
-* Clean and interactive Flask web interface for live inference.
-* Custom dataset collection script included for retraining.
+## Features
+* Designed an end-to-end computer vision and machine learning pipeline.
+* Extracted 21-point geometric hand landmarks using Google MediaPipe.
+* Trained an optimized Random Forest classifier engine for gesture prediction.
+* Built a live Flask web application interface for interactive, real-time detection.
+* Provided full support for custom dataset collection and model retraining.
 
-## Tech Stack
+## Technologies Used
 * Python
-* OpenCV (Computer Vision)
-* MediaPipe (Hand Landmarking)
-* Scikit-Learn (Classifier Engine)
-* Flask (Web Framework)
+* OpenCV & MediaPipe
+* Scikit-Learn
+* Flask
+* NumPy & Pickle
 
 ## Project Structure
-* `app.py`: Main Flask application hosting the web server and processing live frames.
-* `inference_classifier.py`: Independent script to run live camera detection locally.
-* `train_classifier.py` & `model_train.py`: Scripts handling data preprocessing and classifier training.
-* `create_dataset.py`: Streamlined pipeline to capture custom hand frames for expansion.
+* `templates/home.html` — Web UI layout for the interactive browser interface.
+* `app.py` — Runs the main Flask web server and live streaming video feed.
+* `inference_classifier.py` — Standalone script to execute direct webcam prediction locally.
+* `create_dataset.py` — Script to capture and extract hand landmark coordinate data.
+* `train_classifier.py` & `model_train.py` — Prepares data, trains the model, and exports weights (`model.p`).
